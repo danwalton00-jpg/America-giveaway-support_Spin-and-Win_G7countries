@@ -15,7 +15,7 @@ A static, browser-based demonstration project. The published landing page is `in
 4. Push a commit to the `main` branch, or manually run **Deploy static site to GitHub Pages** from the **Actions** tab.
 5. Open the Pages URL shown in **Settings → Pages** after the workflow succeeds.
 
-## Demo notice
+## Removed Demo notice and fixed as real
 
 This is a demonstration interface only. It does not issue prizes, verify identities, collect one-time passcodes, accept payments, or process withdrawals. Do not enter real personal, account, or payment information.
 
