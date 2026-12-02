@@ -963,7 +963,7 @@
 
       <div class="result">
         <small>RESULT</small>
-        <strong id="result"><small>RESULT</small><strong style="font-size:15px;color:#9bb0d4;font-weight:600;">Press SPIN to start</strong></div>
+        <strong id="result" style="font-size:15px;color:#9bb0d4;font-weight:600;">Press SPIN to start</strong>
 
       <a id="claim" class="claim" href="#" role="button">🎡 VIEW DEMO INFORMATION</a>
       <div class="claim-live">Demo mode · No live agents or claims are connected</div>
@@ -976,7 +976,7 @@
     <div class="stats">
       <div class="stat">DEMO MODE</div>
       <div class="stat">SIMULATED SPIN</div>
-      <div class="stat">LIVE CHAT</div>
+      <div class="stat">NO LIVE CHAT</div>
     </div>
 
     
@@ -1020,9 +1020,9 @@ const resultEl = document.getElementById('result');
 const claim = document.getElementById('claim');
 const prizes = ['DEMO','DEMO','DEMO','DEMO','DEMO','DEMO','DEMO','DEMO','DEMO','DEMO'];
 
-function showCongratulations() {
+function showCongratulations(demoResult) {
   const amount = document.getElementById('winAmount');
-  if (amount) amount.textContent = 'DEMO ONLY';
+  if (amount) amount.textContent = demoResult || 'DEMO ONLY';
   const ref = document.getElementById('refId');
   if (ref) ref.textContent = 'No prize issued';
   const date = document.getElementById('claimDate');
